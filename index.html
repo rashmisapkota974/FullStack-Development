@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome Full Stack Development</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <style>
+    .hero-section {
+      background: linear-gradient(135deg, #66e);
+      color: white;
+      padding: 80px 0;
+      margin-bottom: 40px;
+    }
+    .feature-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: none;
+      border-radius: 15px;
+    }
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    .card-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      color: #667eea;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    .section-title {
+      color: #333;
+      font-weight: 600;
+      margin-bottom: 2rem;
+    }
+    /* Move Top Button Styles */
+    #moveTopBtn {
+      display: none;
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 99;
+      font-size: 22px;
+      border: none;
+      outline: none;
+      background-color: #667eea;
+      color: white;
+      cursor: pointer;
+      padding: 12px 18px;
+      border-radius: 50px;
+      box-shadow: 0 4px 12px rgba(102,126,234,0.2);
+      transition: background 0.3s;
+    }
+    #moveTopBtn:hover {
+      background-color: #4953a6;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="logo.png" alt="full stack logo" width="40">
+        <i class="fas fa-code me-2"></i>ePortfolio
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bs.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="js.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container text-center">
+      <h1 class="display-4 fw-bold mb-4">Welcome to Full Stack Development</h1>
+      <p class="lead mb-4">Learn the fundamentals of web development with HTML, CSS, JavaScript, and Bootstrap</p>
+      <a href="fullstack.html" class="btn btn-light btn-lg px-4">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-12">
+        <h2 class="section-title text-center">What is Full Stack Development?</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="card feature-card h-100">
+              <div class="card-body text-center">
+                <i class="fas fa-desktop card-icon"></i>
+                <h5 class="card-title">Front-End</h5>
+                <p class="card-text">What users see and interact with - HTML for structure, CSS for styling, and JavaScript for interactivity.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card feature-card h-100">
+              <div class="card-body text-center">
+                <i class="fas fa-server card-icon"></i>
+                <h5 class="card-title">Back-End</h5>
+                <p class="card-text">Server, database, and application logic - where the magic happens.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Technology Cards -->
+    <div class="row mb-5">
+      <div class="col-12">
+        <h2 class="section-title text-center">Technologies You'll Learn</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card feature-card html-card h-100">
+              <div class="card-body text-center">
+                <i class="fab fa-html5 card-icon text-danger"></i>
+                <h5 class="card-title">HTML</h5>
+                <p class="card-text">The backbone of web pages - structure and content.</p>
+                <a href="html.html" class="btn btn-outline-primary">Learn HTML</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card feature-card css-card h-100">
+              <div class="card-body text-center">
+                <i class="fab fa-css3-alt card-icon text-primary"></i>
+                <h5 class="card-title">CSS</h5>
+                <p class="card-text">Styling and layout for beautiful web designs.</p>
+                <a href="css.html" class="btn btn-outline-primary">Learn CSS</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card feature-card js-card h-100">
+              <div class="card-body text-center">
+                <i class="fab fa-js-square card-icon text-warning"></i>
+                <h5 class="card-title">JavaScript</h5>
+                <p class="card-text">Add interactivity and dynamic content to websites.</p>
+                <a href="js.html" class="btn btn-outline-primary">Learn JavaScript</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap Section -->
+    <div class="row mb-5">
+      <div class="col-12">
+        <div class="card feature-card bootstrap-card">
+          <div class="card-body text-center">
+            <i class="fab fa-bootstrap card-icon text-purple"></i>
+            <h5 class="card-title">Bootstrap Framework</h5>
+            <p class="card-text">Create responsive, mobile-first websites quickly with Bootstrap's pre-built components.</p>
+            <a href="bs.html" class="btn btn-outline-primary">Learn Bootstrap</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Move Top Button -->
+  <button onclick="topFunction()" id="moveTopBtn" title="Go to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-0">&copy; 2025, Powered by-Rasmi</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Show button when user scrolls down 200px
+    window.onscroll = function() {scrollFunction()};
+    function scrollFunction() {
+      const btn = document.getElementById("moveTopBtn");
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    }
+    // Scroll to top when button clicked
+    function topFunction() {
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+  </script>
+</body>
+</html>
